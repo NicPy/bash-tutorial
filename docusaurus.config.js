@@ -14,6 +14,7 @@ const config = {
   // Deployed as a GitHub Pages project site: https://NicPy.github.io/bash-tutorial/
   url: 'https://NicPy.github.io',
   baseUrl: '/bash-tutorial/',
+  trailingSlash: false,
 
   organizationName: 'NicPy',
   projectName: 'bash-tutorial',

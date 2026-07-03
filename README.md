@@ -34,6 +34,23 @@ npm run build    # outputs to ./build
 npm run serve    # preview the production build
 ```
 
+## Deploy to GitHub Pages
+
+Live site: **https://NicPy.github.io/bash-tutorial/**
+
+GitHub Pages must serve the **`gh-pages`** branch (folder `/`), **not** `main`. Serving
+`main` only renders `README.md` — the Docusaurus build output is pushed separately.
+
+**One-time setup:** Settings → Pages → Deploy from a branch → `gh-pages` / `(root)`.
+
+**Publish updates:**
+
+```bash
+USE_SSH=true npm run deploy
+```
+
+(`GIT_USER=NicPy npm run deploy` if you use HTTPS remotes.)
+
 ## Where things live
 
 | Path | What |
