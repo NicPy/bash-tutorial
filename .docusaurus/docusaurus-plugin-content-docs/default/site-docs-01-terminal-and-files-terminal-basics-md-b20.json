@@ -1,0 +1,28 @@
+{
+  "id": "terminal-and-files/terminal-basics",
+  "title": "Terminal Basics",
+  "description": "The shell REPL, moving around the filesystem, and basic file manipulation (create, copy, move, delete) — plus hidden dotfiles.",
+  "source": "@site/docs/01-terminal-and-files/terminal-basics.md",
+  "sourceDirName": "01-terminal-and-files",
+  "slug": "/terminal-and-files/terminal-basics",
+  "permalink": "/bash-tutorial/learn/terminal-and-files/terminal-basics",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Terminal Basics",
+    "description": "The shell REPL, moving around the filesystem, and basic file manipulation (create, copy, move, delete) — plus hidden dotfiles."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Terminal & Files",
+    "permalink": "/bash-tutorial/learn/category/terminal--files"
+  },
+  "next": {
+    "title": "Finding & Reading Files",
+    "permalink": "/bash-tutorial/learn/terminal-and-files/finding-and-reading"
+  }
+}

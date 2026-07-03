@@ -1,0 +1,28 @@
+{
+  "id": "reference/best-practices",
+  "title": "Safe Bash (Best Practices)",
+  "description": "The quoting rules, safety flags, and habits that separate scripts that work from scripts that work at 3am on someone else's machine.",
+  "source": "@site/docs/reference/best-practices.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/best-practices",
+  "permalink": "/bash-tutorial/learn/reference/best-practices",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Safe Bash (Best Practices)",
+    "description": "The quoting rules, safety flags, and habits that separate scripts that work from scripts that work at 3am on someone else's machine."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Reference",
+    "permalink": "/bash-tutorial/learn/category/reference"
+  },
+  "next": {
+    "title": "The Cheat Sheet",
+    "permalink": "/bash-tutorial/learn/reference/cheatsheet"
+  }
+}

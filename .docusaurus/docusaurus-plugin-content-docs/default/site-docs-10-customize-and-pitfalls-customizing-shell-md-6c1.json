@@ -1,0 +1,28 @@
+{
+  "id": "customize-and-pitfalls/customizing-shell",
+  "title": "Customizing Your Shell",
+  "description": "The PS1 prompt string, .bashrc vs .bash_profile, aliases, functions, shopt options, and the readline shortcuts that make interactive bash fast.",
+  "source": "@site/docs/10-customize-and-pitfalls/customizing-shell.md",
+  "sourceDirName": "10-customize-and-pitfalls",
+  "slug": "/customize-and-pitfalls/customizing-shell",
+  "permalink": "/bash-tutorial/learn/customize-and-pitfalls/customizing-shell",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Customizing Your Shell",
+    "description": "The PS1 prompt string, .bashrc vs .bash_profile, aliases, functions, shopt options, and the readline shortcuts that make interactive bash fast."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Customize & Pitfalls",
+    "permalink": "/bash-tutorial/learn/category/customize--pitfalls"
+  },
+  "next": {
+    "title": "Common Pitfalls",
+    "permalink": "/bash-tutorial/learn/customize-and-pitfalls/pitfalls"
+  }
+}

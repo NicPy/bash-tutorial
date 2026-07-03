@@ -1,0 +1,28 @@
+{
+  "id": "scripting-fundamentals/loops",
+  "title": "Loops",
+  "description": "for loops over lists, globs, and ranges, C-style for ((...)), while/until loops, reading files line by line, and break/continue.",
+  "source": "@site/docs/03-scripting-fundamentals/loops.md",
+  "sourceDirName": "03-scripting-fundamentals",
+  "slug": "/scripting-fundamentals/loops",
+  "permalink": "/bash-tutorial/learn/scripting-fundamentals/loops",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Loops",
+    "description": "for loops over lists, globs, and ranges, C-style for ((...)), while/until loops, reading files line by line, and break/continue."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Conditionals",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/conditionals"
+  },
+  "next": {
+    "title": "Input & Output Redirection",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/io-redirection"
+  }
+}

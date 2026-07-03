@@ -1,0 +1,25 @@
+{
+  "id": "intro",
+  "title": "Start Here",
+  "description": "How to use this Bash cheat-code guide, and the fastest path from beginner to confident scripter.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/bash-tutorial/learn/intro",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "slug": "/intro",
+    "title": "Start Here",
+    "description": "How to use this Bash cheat-code guide, and the fastest path from beginner to confident scripter."
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Terminal & Files",
+    "permalink": "/bash-tutorial/learn/category/terminal--files"
+  }
+}

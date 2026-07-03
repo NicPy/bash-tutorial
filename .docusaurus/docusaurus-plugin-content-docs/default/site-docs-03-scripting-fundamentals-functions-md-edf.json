@@ -1,0 +1,28 @@
+{
+  "id": "scripting-fundamentals/functions",
+  "title": "Functions",
+  "description": "Define bash functions, pass arguments with $1 $@ $#, scope variables with local, and return exit codes vs printing output.",
+  "source": "@site/docs/03-scripting-fundamentals/functions.md",
+  "sourceDirName": "03-scripting-fundamentals",
+  "slug": "/scripting-fundamentals/functions",
+  "permalink": "/bash-tutorial/learn/scripting-fundamentals/functions",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Functions",
+    "description": "Define bash functions, pass arguments with $1 $@ $#, scope variables with local, and return exit codes vs printing output."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Your First Script",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/first-script"
+  },
+  "next": {
+    "title": "Conditionals",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/conditionals"
+  }
+}

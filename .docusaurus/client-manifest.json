@@ -1,0 +1,695 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "3693": [
+      "3693"
+    ],
+    "5062": [
+      "5062"
+    ],
+    "17896441": [
+      "4014",
+      "106"
+    ],
+    "main": [
+      "4014",
+      "9783",
+      "1889"
+    ],
+    "runtime~main": [
+      "1889",
+      "4014",
+      "9783"
+    ],
+    "069b968b": [
+      "2592"
+    ],
+    "08621410": [
+      "3940"
+    ],
+    "08bc4d93": [
+      "2255"
+    ],
+    "0d98ca15": [
+      "7475"
+    ],
+    "0e384e19": [
+      "5217"
+    ],
+    "14eb3368": [
+      "4014",
+      "7234"
+    ],
+    "161306a7": [
+      "1357"
+    ],
+    "20b4c23a": [
+      "2821"
+    ],
+    "2c0f0186": [
+      "3172"
+    ],
+    "31f78c3e": [
+      "5678"
+    ],
+    "3e6a0be2": [
+      "6536"
+    ],
+    "50b0511c": [
+      "5829"
+    ],
+    "5160fa2a": [
+      "8644"
+    ],
+    "56b413ad": [
+      "408"
+    ],
+    "56fd5363": [
+      "9206"
+    ],
+    "5c278462": [
+      "615"
+    ],
+    "5e95c892": [
+      "1668"
+    ],
+    "61db0e48": [
+      "5100"
+    ],
+    "67a0a67a": [
+      "4245"
+    ],
+    "69f53e4e": [
+      "9195"
+    ],
+    "6c1fc10d": [
+      "4944"
+    ],
+    "70ceab3e": [
+      "7064"
+    ],
+    "794fcbba": [
+      "9594"
+    ],
+    "89600e23": [
+      "8473"
+    ],
+    "8d913e4b": [
+      "6088"
+    ],
+    "92eec951": [
+      "4035"
+    ],
+    "9b558cb4": [
+      "3190"
+    ],
+    "a3c282c1": [
+      "3747"
+    ],
+    "a7456010": [
+      "3056"
+    ],
+    "a7bd4aaa": [
+      "5575"
+    ],
+    "a94703ab": [
+      "4014",
+      "6785"
+    ],
+    "aba21aa0": [
+      "6128"
+    ],
+    "b200fc16": [
+      "9656"
+    ],
+    "b998d6c8": [
+      "6837"
+    ],
+    "bf39b95c": [
+      "2153"
+    ],
+    "c224836b": [
+      "7150"
+    ],
+    "c42a0145": [
+      "2258"
+    ],
+    "c4f5d8e4": [
+      "4014",
+      "4823"
+    ],
+    "c5b1c6ac": [
+      "232"
+    ],
+    "c78d9962": [
+      "1824"
+    ],
+    "dc344782": [
+      "3253"
+    ],
+    "dc4442ac": [
+      "8375"
+    ],
+    "dc84a0cd": [
+      "2931"
+    ],
+    "e1541262": [
+      "6500"
+    ],
+    "e753a8ae": [
+      "6347"
+    ],
+    "ec38f0e1": [
+      "5535"
+    ],
+    "ed0f925a": [
+      "8842"
+    ],
+    "edfd3a5d": [
+      "4866"
+    ],
+    "f8568c91": [
+      "9926"
+    ],
+    "fab5aca0": [
+      "337"
+    ],
+    "styles": [
+      "106",
+      "1889",
+      "4823",
+      "6785",
+      "7234",
+      "9783",
+      "4014"
+    ]
+  },
+  "assets": {
+    "106": {
+      "js": [
+        {
+          "file": "assets/js/17896441.46315ab0.js",
+          "hash": "e72f4028a3e03fd1",
+          "publicPath": "/bash-tutorial/assets/js/17896441.46315ab0.js"
+        }
+      ]
+    },
+    "232": {
+      "js": [
+        {
+          "file": "assets/js/c5b1c6ac.cda21314.js",
+          "hash": "50ece1562ffc7b8f",
+          "publicPath": "/bash-tutorial/assets/js/c5b1c6ac.cda21314.js"
+        }
+      ]
+    },
+    "337": {
+      "js": [
+        {
+          "file": "assets/js/fab5aca0.a7d1ad67.js",
+          "hash": "3e36813b56052f7c",
+          "publicPath": "/bash-tutorial/assets/js/fab5aca0.a7d1ad67.js"
+        }
+      ]
+    },
+    "408": {
+      "js": [
+        {
+          "file": "assets/js/56b413ad.1ffa5505.js",
+          "hash": "4ba4372bc70ba9ca",
+          "publicPath": "/bash-tutorial/assets/js/56b413ad.1ffa5505.js"
+        }
+      ]
+    },
+    "615": {
+      "js": [
+        {
+          "file": "assets/js/5c278462.4fc9bdef.js",
+          "hash": "259013e492dde8b2",
+          "publicPath": "/bash-tutorial/assets/js/5c278462.4fc9bdef.js"
+        }
+      ]
+    },
+    "1357": {
+      "js": [
+        {
+          "file": "assets/js/161306a7.6f6aaeb5.js",
+          "hash": "984f81051bc7322f",
+          "publicPath": "/bash-tutorial/assets/js/161306a7.6f6aaeb5.js"
+        }
+      ]
+    },
+    "1668": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.3a77bd88.js",
+          "hash": "874c15986e84ea05",
+          "publicPath": "/bash-tutorial/assets/js/5e95c892.3a77bd88.js"
+        }
+      ]
+    },
+    "1824": {
+      "js": [
+        {
+          "file": "assets/js/c78d9962.914aec7e.js",
+          "hash": "f820dfb03ca4f2e3",
+          "publicPath": "/bash-tutorial/assets/js/c78d9962.914aec7e.js"
+        }
+      ]
+    },
+    "1889": {
+      "js": [
+        {
+          "file": "assets/js/main.47f3ddc2.js",
+          "hash": "de1b1f692f7dba27",
+          "publicPath": "/bash-tutorial/assets/js/main.47f3ddc2.js"
+        }
+      ]
+    },
+    "2153": {
+      "js": [
+        {
+          "file": "assets/js/bf39b95c.e3645f68.js",
+          "hash": "d3d9701d001cc1ab",
+          "publicPath": "/bash-tutorial/assets/js/bf39b95c.e3645f68.js"
+        }
+      ]
+    },
+    "2255": {
+      "js": [
+        {
+          "file": "assets/js/08bc4d93.23213736.js",
+          "hash": "bbd903a54a581dbc",
+          "publicPath": "/bash-tutorial/assets/js/08bc4d93.23213736.js"
+        }
+      ]
+    },
+    "2258": {
+      "js": [
+        {
+          "file": "assets/js/c42a0145.1766d05f.js",
+          "hash": "a2f8fbc4a9b0ee68",
+          "publicPath": "/bash-tutorial/assets/js/c42a0145.1766d05f.js"
+        }
+      ]
+    },
+    "2592": {
+      "js": [
+        {
+          "file": "assets/js/069b968b.aafead41.js",
+          "hash": "865135a43d3e4c68",
+          "publicPath": "/bash-tutorial/assets/js/069b968b.aafead41.js"
+        }
+      ]
+    },
+    "2821": {
+      "js": [
+        {
+          "file": "assets/js/20b4c23a.00074b34.js",
+          "hash": "b197db6f88e09cf4",
+          "publicPath": "/bash-tutorial/assets/js/20b4c23a.00074b34.js"
+        }
+      ]
+    },
+    "2931": {
+      "js": [
+        {
+          "file": "assets/js/dc84a0cd.44ee897f.js",
+          "hash": "6abb50d97df59fec",
+          "publicPath": "/bash-tutorial/assets/js/dc84a0cd.44ee897f.js"
+        }
+      ]
+    },
+    "3056": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.2c0b8f75.js",
+          "hash": "3f87dec0af463618",
+          "publicPath": "/bash-tutorial/assets/js/a7456010.2c0b8f75.js"
+        }
+      ]
+    },
+    "3172": {
+      "js": [
+        {
+          "file": "assets/js/2c0f0186.bb9e76fe.js",
+          "hash": "427af48a6f7d9fcc",
+          "publicPath": "/bash-tutorial/assets/js/2c0f0186.bb9e76fe.js"
+        }
+      ]
+    },
+    "3190": {
+      "js": [
+        {
+          "file": "assets/js/9b558cb4.f0657393.js",
+          "hash": "1b88ca57997fcb86",
+          "publicPath": "/bash-tutorial/assets/js/9b558cb4.f0657393.js"
+        }
+      ]
+    },
+    "3253": {
+      "js": [
+        {
+          "file": "assets/js/dc344782.7a9b0fff.js",
+          "hash": "8e67e6088783cd89",
+          "publicPath": "/bash-tutorial/assets/js/dc344782.7a9b0fff.js"
+        }
+      ]
+    },
+    "3693": {
+      "js": [
+        {
+          "file": "assets/js/3693.33a8240c.js",
+          "hash": "51a22c775904a028",
+          "publicPath": "/bash-tutorial/assets/js/3693.33a8240c.js"
+        }
+      ]
+    },
+    "3747": {
+      "js": [
+        {
+          "file": "assets/js/a3c282c1.c6d6199c.js",
+          "hash": "17263583f54eceea",
+          "publicPath": "/bash-tutorial/assets/js/a3c282c1.c6d6199c.js"
+        }
+      ]
+    },
+    "3940": {
+      "js": [
+        {
+          "file": "assets/js/08621410.bbde6b52.js",
+          "hash": "17181f7826f8c755",
+          "publicPath": "/bash-tutorial/assets/js/08621410.bbde6b52.js"
+        }
+      ]
+    },
+    "4014": {
+      "css": [
+        {
+          "file": "assets/css/styles.83252c5e.css",
+          "hash": "70b76ffed227bf6f",
+          "publicPath": "/bash-tutorial/assets/css/styles.83252c5e.css"
+        }
+      ]
+    },
+    "4035": {
+      "js": [
+        {
+          "file": "assets/js/92eec951.04a303b7.js",
+          "hash": "b64b8e8bb5417ccb",
+          "publicPath": "/bash-tutorial/assets/js/92eec951.04a303b7.js"
+        }
+      ]
+    },
+    "4245": {
+      "js": [
+        {
+          "file": "assets/js/67a0a67a.56990490.js",
+          "hash": "e6a7091619548473",
+          "publicPath": "/bash-tutorial/assets/js/67a0a67a.56990490.js"
+        }
+      ]
+    },
+    "4823": {
+      "js": [
+        {
+          "file": "assets/js/c4f5d8e4.7066cd62.js",
+          "hash": "2a45b48263dd3628",
+          "publicPath": "/bash-tutorial/assets/js/c4f5d8e4.7066cd62.js"
+        }
+      ]
+    },
+    "4866": {
+      "js": [
+        {
+          "file": "assets/js/edfd3a5d.6fcd1d88.js",
+          "hash": "a36a51a3f7336339",
+          "publicPath": "/bash-tutorial/assets/js/edfd3a5d.6fcd1d88.js"
+        }
+      ]
+    },
+    "4944": {
+      "js": [
+        {
+          "file": "assets/js/6c1fc10d.34c0ed5b.js",
+          "hash": "b944d3fe15814cf8",
+          "publicPath": "/bash-tutorial/assets/js/6c1fc10d.34c0ed5b.js"
+        }
+      ]
+    },
+    "5062": {
+      "js": [
+        {
+          "file": "assets/js/5062.25d0d489.js",
+          "hash": "b103aa0131333180",
+          "publicPath": "/bash-tutorial/assets/js/5062.25d0d489.js"
+        }
+      ]
+    },
+    "5100": {
+      "js": [
+        {
+          "file": "assets/js/61db0e48.61114f03.js",
+          "hash": "64c46319d992642d",
+          "publicPath": "/bash-tutorial/assets/js/61db0e48.61114f03.js"
+        }
+      ]
+    },
+    "5217": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.d08cb59c.js",
+          "hash": "4dcdee04618c68e5",
+          "publicPath": "/bash-tutorial/assets/js/0e384e19.d08cb59c.js"
+        }
+      ]
+    },
+    "5535": {
+      "js": [
+        {
+          "file": "assets/js/ec38f0e1.429298fd.js",
+          "hash": "e5d63f6a64d2fa6d",
+          "publicPath": "/bash-tutorial/assets/js/ec38f0e1.429298fd.js"
+        }
+      ]
+    },
+    "5575": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.973f984b.js",
+          "hash": "bb0d318f7fdf76fb",
+          "publicPath": "/bash-tutorial/assets/js/a7bd4aaa.973f984b.js"
+        }
+      ]
+    },
+    "5678": {
+      "js": [
+        {
+          "file": "assets/js/31f78c3e.b0673c91.js",
+          "hash": "ad2730bc34eb2704",
+          "publicPath": "/bash-tutorial/assets/js/31f78c3e.b0673c91.js"
+        }
+      ]
+    },
+    "5829": {
+      "js": [
+        {
+          "file": "assets/js/50b0511c.5a65267b.js",
+          "hash": "6df144fc068615a7",
+          "publicPath": "/bash-tutorial/assets/js/50b0511c.5a65267b.js"
+        }
+      ]
+    },
+    "6088": {
+      "js": [
+        {
+          "file": "assets/js/8d913e4b.a301bc83.js",
+          "hash": "18e4eff9c185fcde",
+          "publicPath": "/bash-tutorial/assets/js/8d913e4b.a301bc83.js"
+        }
+      ]
+    },
+    "6128": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.853d8e6c.js",
+          "hash": "0b21fe28770c24f2",
+          "publicPath": "/bash-tutorial/assets/js/aba21aa0.853d8e6c.js"
+        }
+      ]
+    },
+    "6347": {
+      "js": [
+        {
+          "file": "assets/js/e753a8ae.0b6b86e0.js",
+          "hash": "385286d15774f1d5",
+          "publicPath": "/bash-tutorial/assets/js/e753a8ae.0b6b86e0.js"
+        }
+      ]
+    },
+    "6500": {
+      "js": [
+        {
+          "file": "assets/js/e1541262.fef599a3.js",
+          "hash": "b1c2f317b52dab91",
+          "publicPath": "/bash-tutorial/assets/js/e1541262.fef599a3.js"
+        }
+      ]
+    },
+    "6536": {
+      "js": [
+        {
+          "file": "assets/js/3e6a0be2.546bd4c1.js",
+          "hash": "c97f1821f25ccdc8",
+          "publicPath": "/bash-tutorial/assets/js/3e6a0be2.546bd4c1.js"
+        }
+      ]
+    },
+    "6785": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.808b2d67.js",
+          "hash": "4deaf102d688e613",
+          "publicPath": "/bash-tutorial/assets/js/a94703ab.808b2d67.js"
+        }
+      ]
+    },
+    "6837": {
+      "js": [
+        {
+          "file": "assets/js/b998d6c8.002e3b4e.js",
+          "hash": "430ede9c38163920",
+          "publicPath": "/bash-tutorial/assets/js/b998d6c8.002e3b4e.js"
+        }
+      ]
+    },
+    "7064": {
+      "js": [
+        {
+          "file": "assets/js/70ceab3e.7ed3e70e.js",
+          "hash": "d0097eeda076fcdc",
+          "publicPath": "/bash-tutorial/assets/js/70ceab3e.7ed3e70e.js"
+        }
+      ]
+    },
+    "7150": {
+      "js": [
+        {
+          "file": "assets/js/c224836b.8373c6d4.js",
+          "hash": "0a2f18dfaf4e64b2",
+          "publicPath": "/bash-tutorial/assets/js/c224836b.8373c6d4.js"
+        }
+      ]
+    },
+    "7234": {
+      "js": [
+        {
+          "file": "assets/js/14eb3368.28fb2139.js",
+          "hash": "ffc78fb1ccb44d29",
+          "publicPath": "/bash-tutorial/assets/js/14eb3368.28fb2139.js"
+        }
+      ]
+    },
+    "7475": {
+      "js": [
+        {
+          "file": "assets/js/0d98ca15.893bdf3f.js",
+          "hash": "8cb3d1199e1dc8d6",
+          "publicPath": "/bash-tutorial/assets/js/0d98ca15.893bdf3f.js"
+        }
+      ]
+    },
+    "8375": {
+      "js": [
+        {
+          "file": "assets/js/dc4442ac.95ea4579.js",
+          "hash": "dd233ffbc0c48007",
+          "publicPath": "/bash-tutorial/assets/js/dc4442ac.95ea4579.js"
+        }
+      ]
+    },
+    "8473": {
+      "js": [
+        {
+          "file": "assets/js/89600e23.9a0d42dc.js",
+          "hash": "147e0ccc2a566a33",
+          "publicPath": "/bash-tutorial/assets/js/89600e23.9a0d42dc.js"
+        }
+      ]
+    },
+    "8644": {
+      "js": [
+        {
+          "file": "assets/js/5160fa2a.76634d4a.js",
+          "hash": "c5059c526627e88b",
+          "publicPath": "/bash-tutorial/assets/js/5160fa2a.76634d4a.js"
+        }
+      ]
+    },
+    "8842": {
+      "js": [
+        {
+          "file": "assets/js/ed0f925a.e24e63be.js",
+          "hash": "51cd51c39424b2b0",
+          "publicPath": "/bash-tutorial/assets/js/ed0f925a.e24e63be.js"
+        }
+      ]
+    },
+    "9195": {
+      "js": [
+        {
+          "file": "assets/js/69f53e4e.adf324b0.js",
+          "hash": "1c690e13bc969d06",
+          "publicPath": "/bash-tutorial/assets/js/69f53e4e.adf324b0.js"
+        }
+      ]
+    },
+    "9206": {
+      "js": [
+        {
+          "file": "assets/js/56fd5363.77b22f0b.js",
+          "hash": "b8903bd686ae64a4",
+          "publicPath": "/bash-tutorial/assets/js/56fd5363.77b22f0b.js"
+        }
+      ]
+    },
+    "9594": {
+      "js": [
+        {
+          "file": "assets/js/794fcbba.60b92dbd.js",
+          "hash": "bf08159703d960af",
+          "publicPath": "/bash-tutorial/assets/js/794fcbba.60b92dbd.js"
+        }
+      ]
+    },
+    "9656": {
+      "js": [
+        {
+          "file": "assets/js/b200fc16.c45a9bfd.js",
+          "hash": "205a52ff721998de",
+          "publicPath": "/bash-tutorial/assets/js/b200fc16.c45a9bfd.js"
+        }
+      ]
+    },
+    "9783": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.b02389d4.js",
+          "hash": "de1665eddbafd418",
+          "publicPath": "/bash-tutorial/assets/js/runtime~main.b02389d4.js"
+        }
+      ]
+    },
+    "9926": {
+      "js": [
+        {
+          "file": "assets/js/f8568c91.69349c0d.js",
+          "hash": "916170a966f69fb1",
+          "publicPath": "/bash-tutorial/assets/js/f8568c91.69349c0d.js"
+        }
+      ]
+    }
+  }
+}

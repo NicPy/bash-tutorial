@@ -1,0 +1,24 @@
+{
+  "id": "reference/cheatsheet",
+  "title": "The Cheat Sheet",
+  "description": "One page. Every syntax you'll forget — navigation, variables, expansions, conditionals, loops, arrays, text tools, and more. Bookmark it.",
+  "source": "@site/docs/reference/cheatsheet.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/cheatsheet",
+  "permalink": "/bash-tutorial/learn/reference/cheatsheet",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "The Cheat Sheet",
+    "description": "One page. Every syntax you'll forget — navigation, variables, expansions, conditionals, loops, arrays, text tools, and more. Bookmark it."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Safe Bash (Best Practices)",
+    "permalink": "/bash-tutorial/learn/reference/best-practices"
+  }
+}

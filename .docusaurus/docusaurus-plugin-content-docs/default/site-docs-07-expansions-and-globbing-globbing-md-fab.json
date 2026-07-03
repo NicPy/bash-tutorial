@@ -1,0 +1,28 @@
+{
+  "id": "expansions-and-globbing/globbing",
+  "title": "Globbing",
+  "description": "Wildcards for matching filenames — *, ?, character classes, extended globbing patterns, and the shopt options that change how they behave.",
+  "source": "@site/docs/07-expansions-and-globbing/globbing.md",
+  "sourceDirName": "07-expansions-and-globbing",
+  "slug": "/expansions-and-globbing/globbing",
+  "permalink": "/bash-tutorial/learn/expansions-and-globbing/globbing",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Globbing",
+    "description": "Wildcards for matching filenames — *, ?, character classes, extended globbing patterns, and the shopt options that change how they behave."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Parameter Expansion & Arrays",
+    "permalink": "/bash-tutorial/learn/expansions-and-globbing/parameter-expansion"
+  },
+  "next": {
+    "title": "Brace Expansion",
+    "permalink": "/bash-tutorial/learn/expansions-and-globbing/brace-expansion"
+  }
+}

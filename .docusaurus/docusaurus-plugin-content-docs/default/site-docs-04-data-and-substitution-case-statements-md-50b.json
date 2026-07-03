@@ -1,0 +1,28 @@
+{
+  "id": "data-and-substitution/case-statements",
+  "title": "Case Statements",
+  "description": "Pattern-match a single value against multiple cases with `case ... esac`, including glob patterns, `|` alternatives, and the three block terminators.",
+  "source": "@site/docs/04-data-and-substitution/case-statements.md",
+  "sourceDirName": "04-data-and-substitution",
+  "slug": "/data-and-substitution/case-statements",
+  "permalink": "/bash-tutorial/learn/data-and-substitution/case-statements",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Case Statements",
+    "description": "Pattern-match a single value against multiple cases with `case ... esac`, including glob patterns, `|` alternatives, and the three block terminators."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data & Substitution",
+    "permalink": "/bash-tutorial/learn/category/data--substitution"
+  },
+  "next": {
+    "title": "Arrays & IFS",
+    "permalink": "/bash-tutorial/learn/data-and-substitution/arrays"
+  }
+}

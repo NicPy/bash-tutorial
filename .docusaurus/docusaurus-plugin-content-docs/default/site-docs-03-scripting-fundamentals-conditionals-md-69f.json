@@ -1,0 +1,28 @@
+{
+  "id": "scripting-fundamentals/conditionals",
+  "title": "Conditionals",
+  "description": "if/elif/else, exit statuses, test and [ ] vs [[ ]], string/number/file checks, and combining conditions with && and ||.",
+  "source": "@site/docs/03-scripting-fundamentals/conditionals.md",
+  "sourceDirName": "03-scripting-fundamentals",
+  "slug": "/scripting-fundamentals/conditionals",
+  "permalink": "/bash-tutorial/learn/scripting-fundamentals/conditionals",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Conditionals",
+    "description": "if/elif/else, exit statuses, test and [ ] vs [[ ]], string/number/file checks, and combining conditions with && and ||."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Functions",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/functions"
+  },
+  "next": {
+    "title": "Loops",
+    "permalink": "/bash-tutorial/learn/scripting-fundamentals/loops"
+  }
+}

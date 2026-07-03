@@ -1,0 +1,190 @@
+{
+  "/bash-tutorial/learn-a02": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/bash-tutorial/learn-237": {
+    "__comp": "a7bd4aaa",
+    "__props": "dc84a0cd"
+  },
+  "/bash-tutorial/learn-5c8": {
+    "__comp": "a94703ab"
+  },
+  "/bash-tutorial/learn/advanced-bash/signals-and-pipes-c8a": {
+    "__comp": "17896441",
+    "content": "9b558cb4"
+  },
+  "/bash-tutorial/learn/advanced-bash/terminal-control-dff": {
+    "__comp": "17896441",
+    "content": "92eec951"
+  },
+  "/bash-tutorial/learn/advanced-bash/test-and-brackets-844": {
+    "__comp": "17896441",
+    "content": "5160fa2a"
+  },
+  "/bash-tutorial/learn/category/advanced-bash-5a1": {
+    "__comp": "14eb3368",
+    "__props": "f8568c91"
+  },
+  "/bash-tutorial/learn/category/commands--system-753": {
+    "__comp": "14eb3368",
+    "__props": "08621410"
+  },
+  "/bash-tutorial/learn/category/customize--pitfalls-ed6": {
+    "__comp": "14eb3368",
+    "__props": "a3c282c1"
+  },
+  "/bash-tutorial/learn/category/data--substitution-4a9": {
+    "__comp": "14eb3368",
+    "__props": "20b4c23a"
+  },
+  "/bash-tutorial/learn/category/expansions--globbing-602": {
+    "__comp": "14eb3368",
+    "__props": "c78d9962"
+  },
+  "/bash-tutorial/learn/category/formatting-dates--regex-00f": {
+    "__comp": "14eb3368",
+    "__props": "0d98ca15"
+  },
+  "/bash-tutorial/learn/category/real-world-scripts-2d3": {
+    "__comp": "14eb3368",
+    "__props": "3e6a0be2"
+  },
+  "/bash-tutorial/learn/category/reference-648": {
+    "__comp": "14eb3368",
+    "__props": "67a0a67a"
+  },
+  "/bash-tutorial/learn/category/scripting-fundamentals-f89": {
+    "__comp": "14eb3368",
+    "__props": "2c0f0186"
+  },
+  "/bash-tutorial/learn/category/terminal--files-fab": {
+    "__comp": "14eb3368",
+    "__props": "56fd5363"
+  },
+  "/bash-tutorial/learn/category/text-processing-008": {
+    "__comp": "14eb3368",
+    "__props": "c224836b"
+  },
+  "/bash-tutorial/learn/commands-and-system/commands-and-variables-258": {
+    "__comp": "17896441",
+    "content": "dc344782"
+  },
+  "/bash-tutorial/learn/commands-and-system/permissions-f0c": {
+    "__comp": "17896441",
+    "content": "89600e23"
+  },
+  "/bash-tutorial/learn/commands-and-system/vim-737": {
+    "__comp": "17896441",
+    "content": "069b968b"
+  },
+  "/bash-tutorial/learn/customize-and-pitfalls/customizing-shell-fe0": {
+    "__comp": "17896441",
+    "content": "6c1fc10d"
+  },
+  "/bash-tutorial/learn/customize-and-pitfalls/forkbomb-and-debugging-071": {
+    "__comp": "17896441",
+    "content": "c5b1c6ac"
+  },
+  "/bash-tutorial/learn/customize-and-pitfalls/pitfalls-ced": {
+    "__comp": "17896441",
+    "content": "ec38f0e1"
+  },
+  "/bash-tutorial/learn/data-and-substitution/arrays-8e2": {
+    "__comp": "17896441",
+    "content": "70ceab3e"
+  },
+  "/bash-tutorial/learn/data-and-substitution/case-statements-f45": {
+    "__comp": "17896441",
+    "content": "50b0511c"
+  },
+  "/bash-tutorial/learn/data-and-substitution/substitution-f92": {
+    "__comp": "17896441",
+    "content": "e1541262"
+  },
+  "/bash-tutorial/learn/expansions-and-globbing/brace-expansion-50d": {
+    "__comp": "17896441",
+    "content": "8d913e4b"
+  },
+  "/bash-tutorial/learn/expansions-and-globbing/globbing-16e": {
+    "__comp": "17896441",
+    "content": "fab5aca0"
+  },
+  "/bash-tutorial/learn/expansions-and-globbing/parameter-expansion-7cd": {
+    "__comp": "17896441",
+    "content": "ed0f925a"
+  },
+  "/bash-tutorial/learn/formatting-and-regex/printf-and-dates-45f": {
+    "__comp": "17896441",
+    "content": "5c278462"
+  },
+  "/bash-tutorial/learn/formatting-and-regex/regex-and-mapfile-560": {
+    "__comp": "17896441",
+    "content": "794fcbba"
+  },
+  "/bash-tutorial/learn/intro-1a6": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/bash-tutorial/learn/real-world-scripts/arguments-pipes-timing-661": {
+    "__comp": "17896441",
+    "content": "dc4442ac"
+  },
+  "/bash-tutorial/learn/real-world-scripts/sourcing-and-scope-56e": {
+    "__comp": "17896441",
+    "content": "61db0e48"
+  },
+  "/bash-tutorial/learn/reference/best-practices-047": {
+    "__comp": "17896441",
+    "content": "08bc4d93"
+  },
+  "/bash-tutorial/learn/reference/cheatsheet-4c0": {
+    "__comp": "17896441",
+    "content": "b998d6c8"
+  },
+  "/bash-tutorial/learn/scripting-fundamentals/conditionals-373": {
+    "__comp": "17896441",
+    "content": "69f53e4e"
+  },
+  "/bash-tutorial/learn/scripting-fundamentals/first-script-1a6": {
+    "__comp": "17896441",
+    "content": "161306a7"
+  },
+  "/bash-tutorial/learn/scripting-fundamentals/functions-31c": {
+    "__comp": "17896441",
+    "content": "edfd3a5d"
+  },
+  "/bash-tutorial/learn/scripting-fundamentals/io-redirection-6b2": {
+    "__comp": "17896441",
+    "content": "bf39b95c"
+  },
+  "/bash-tutorial/learn/scripting-fundamentals/loops-ed8": {
+    "__comp": "17896441",
+    "content": "56b413ad"
+  },
+  "/bash-tutorial/learn/terminal-and-files/finding-and-reading-8ea": {
+    "__comp": "17896441",
+    "content": "31f78c3e"
+  },
+  "/bash-tutorial/learn/terminal-and-files/terminal-basics-1b5": {
+    "__comp": "17896441",
+    "content": "b200fc16"
+  },
+  "/bash-tutorial/learn/text-processing/find-4d4": {
+    "__comp": "17896441",
+    "content": "c42a0145"
+  },
+  "/bash-tutorial/learn/text-processing/text-processing-819": {
+    "__comp": "17896441",
+    "content": "e753a8ae"
+  },
+  "/bash-tutorial/-0af": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

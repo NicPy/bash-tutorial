@@ -1,0 +1,238 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/bash-tutorial/learn",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/bash-tutorial/learn",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "advanced-bash/signals-and-pipes",
+              "path": "/bash-tutorial/learn/advanced-bash/signals-and-pipes",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced-bash/terminal-control",
+              "path": "/bash-tutorial/learn/advanced-bash/terminal-control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced-bash/test-and-brackets",
+              "path": "/bash-tutorial/learn/advanced-bash/test-and-brackets",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "commands-and-system/commands-and-variables",
+              "path": "/bash-tutorial/learn/commands-and-system/commands-and-variables",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "commands-and-system/permissions",
+              "path": "/bash-tutorial/learn/commands-and-system/permissions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "commands-and-system/vim",
+              "path": "/bash-tutorial/learn/commands-and-system/vim",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "customize-and-pitfalls/customizing-shell",
+              "path": "/bash-tutorial/learn/customize-and-pitfalls/customizing-shell",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "customize-and-pitfalls/forkbomb-and-debugging",
+              "path": "/bash-tutorial/learn/customize-and-pitfalls/forkbomb-and-debugging",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "customize-and-pitfalls/pitfalls",
+              "path": "/bash-tutorial/learn/customize-and-pitfalls/pitfalls",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-and-substitution/arrays",
+              "path": "/bash-tutorial/learn/data-and-substitution/arrays",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-and-substitution/case-statements",
+              "path": "/bash-tutorial/learn/data-and-substitution/case-statements",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-and-substitution/substitution",
+              "path": "/bash-tutorial/learn/data-and-substitution/substitution",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "expansions-and-globbing/brace-expansion",
+              "path": "/bash-tutorial/learn/expansions-and-globbing/brace-expansion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "expansions-and-globbing/globbing",
+              "path": "/bash-tutorial/learn/expansions-and-globbing/globbing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "expansions-and-globbing/parameter-expansion",
+              "path": "/bash-tutorial/learn/expansions-and-globbing/parameter-expansion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "formatting-and-regex/printf-and-dates",
+              "path": "/bash-tutorial/learn/formatting-and-regex/printf-and-dates",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "formatting-and-regex/regex-and-mapfile",
+              "path": "/bash-tutorial/learn/formatting-and-regex/regex-and-mapfile",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/bash-tutorial/learn/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-world-scripts/arguments-pipes-timing",
+              "path": "/bash-tutorial/learn/real-world-scripts/arguments-pipes-timing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-world-scripts/sourcing-and-scope",
+              "path": "/bash-tutorial/learn/real-world-scripts/sourcing-and-scope",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/best-practices",
+              "path": "/bash-tutorial/learn/reference/best-practices",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/cheatsheet",
+              "path": "/bash-tutorial/learn/reference/cheatsheet",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scripting-fundamentals/conditionals",
+              "path": "/bash-tutorial/learn/scripting-fundamentals/conditionals",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scripting-fundamentals/first-script",
+              "path": "/bash-tutorial/learn/scripting-fundamentals/first-script",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scripting-fundamentals/functions",
+              "path": "/bash-tutorial/learn/scripting-fundamentals/functions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scripting-fundamentals/io-redirection",
+              "path": "/bash-tutorial/learn/scripting-fundamentals/io-redirection",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scripting-fundamentals/loops",
+              "path": "/bash-tutorial/learn/scripting-fundamentals/loops",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "terminal-and-files/finding-and-reading",
+              "path": "/bash-tutorial/learn/terminal-and-files/finding-and-reading",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "terminal-and-files/terminal-basics",
+              "path": "/bash-tutorial/learn/terminal-and-files/terminal-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "text-processing/find",
+              "path": "/bash-tutorial/learn/text-processing/find",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "text-processing/text-processing",
+              "path": "/bash-tutorial/learn/text-processing/text-processing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/terminal--files",
+              "path": "/bash-tutorial/learn/category/terminal--files",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/commands--system",
+              "path": "/bash-tutorial/learn/category/commands--system",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/scripting-fundamentals",
+              "path": "/bash-tutorial/learn/category/scripting-fundamentals",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/data--substitution",
+              "path": "/bash-tutorial/learn/category/data--substitution",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/text-processing",
+              "path": "/bash-tutorial/learn/category/text-processing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/real-world-scripts",
+              "path": "/bash-tutorial/learn/category/real-world-scripts",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/expansions--globbing",
+              "path": "/bash-tutorial/learn/category/expansions--globbing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/formatting-dates--regex",
+              "path": "/bash-tutorial/learn/category/formatting-dates--regex",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/advanced-bash",
+              "path": "/bash-tutorial/learn/category/advanced-bash",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/customize--pitfalls",
+              "path": "/bash-tutorial/learn/category/customize--pitfalls",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/reference",
+              "path": "/bash-tutorial/learn/category/reference",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/bash-tutorial/learn/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

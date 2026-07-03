@@ -1,0 +1,28 @@
+{
+  "id": "customize-and-pitfalls/forkbomb-and-debugging",
+  "title": "Fork Bombs & Debugging",
+  "description": "Understand (but never run) the classic bash fork bomb, how ulimit protects you, and a practical toolkit for debugging bash scripts.",
+  "source": "@site/docs/10-customize-and-pitfalls/forkbomb-and-debugging.md",
+  "sourceDirName": "10-customize-and-pitfalls",
+  "slug": "/customize-and-pitfalls/forkbomb-and-debugging",
+  "permalink": "/bash-tutorial/learn/customize-and-pitfalls/forkbomb-and-debugging",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Fork Bombs & Debugging",
+    "description": "Understand (but never run) the classic bash fork bomb, how ulimit protects you, and a practical toolkit for debugging bash scripts."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Common Pitfalls",
+    "permalink": "/bash-tutorial/learn/customize-and-pitfalls/pitfalls"
+  },
+  "next": {
+    "title": "Reference",
+    "permalink": "/bash-tutorial/learn/category/reference"
+  }
+}

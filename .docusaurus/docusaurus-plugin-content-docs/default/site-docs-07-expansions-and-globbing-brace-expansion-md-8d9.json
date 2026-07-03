@@ -1,0 +1,28 @@
+{
+  "id": "expansions-and-globbing/brace-expansion",
+  "title": "Brace Expansion",
+  "description": "Generate lists, combinations, and numeric ranges with curly braces — pure string expansion that happens before globbing and never touches the filesystem.",
+  "source": "@site/docs/07-expansions-and-globbing/brace-expansion.md",
+  "sourceDirName": "07-expansions-and-globbing",
+  "slug": "/expansions-and-globbing/brace-expansion",
+  "permalink": "/bash-tutorial/learn/expansions-and-globbing/brace-expansion",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Brace Expansion",
+    "description": "Generate lists, combinations, and numeric ranges with curly braces — pure string expansion that happens before globbing and never touches the filesystem."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Globbing",
+    "permalink": "/bash-tutorial/learn/expansions-and-globbing/globbing"
+  },
+  "next": {
+    "title": "Formatting, Dates & Regex",
+    "permalink": "/bash-tutorial/learn/category/formatting-dates--regex"
+  }
+}
