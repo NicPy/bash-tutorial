@@ -1,0 +1,5 @@
+{
+  "label": "Customize & Pitfalls",
+  "position": 11,
+  "link": { "type": "generated-index", "description": "Prompt customization, readline, common pitfalls, and a fork bomb." }
+}

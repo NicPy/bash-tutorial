@@ -1,0 +1,5 @@
+{
+  "label": "Advanced Bash",
+  "position": 10,
+  "link": { "type": "generated-index", "description": "Tests, signals, named pipes, and controlling the terminal." }
+}

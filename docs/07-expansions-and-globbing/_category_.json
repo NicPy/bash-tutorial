@@ -1,0 +1,5 @@
+{
+  "label": "Expansions & Globbing",
+  "position": 8,
+  "link": { "type": "generated-index", "description": "Parameter expansion, globbing, and brace expansion." }
+}

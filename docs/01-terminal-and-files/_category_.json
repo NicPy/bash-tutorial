@@ -1,0 +1,5 @@
+{
+  "label": "Terminal & Files",
+  "position": 2,
+  "link": { "type": "generated-index", "description": "Move around the shell, manipulate files, and read what's on disk." }
+}

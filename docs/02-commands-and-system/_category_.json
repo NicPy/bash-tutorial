@@ -1,0 +1,5 @@
+{
+  "label": "Commands & System",
+  "position": 3,
+  "link": { "type": "generated-index", "description": "How commands work, reading the manual, variables, vim, and permissions." }
+}

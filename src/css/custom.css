@@ -1,0 +1,53 @@
+/**
+ * Global styles. Infima ships with the classic template.
+ */
+
+:root {
+  --ifm-color-primary: #16794f;
+  --ifm-color-primary-dark: #146d47;
+  --ifm-color-primary-darker: #136743;
+  --ifm-color-primary-darkest: #0f5537;
+  --ifm-color-primary-light: #188557;
+  --ifm-color-primary-lighter: #198b5b;
+  --ifm-color-primary-lightest: #1c9d67;
+  --ifm-code-font-size: 92%;
+  --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', ui-monospace,
+    Menlo, Consolas, 'Liberation Mono', monospace;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+/* Lighter palette for dark mode readability. */
+[data-theme='dark'] {
+  --ifm-color-primary: #2fd39c;
+  --ifm-color-primary-dark: #23c690;
+  --ifm-color-primary-darker: #21bb88;
+  --ifm-color-primary-darkest: #1b9a70;
+  --ifm-color-primary-light: #46d8a8;
+  --ifm-color-primary-lighter: #52dab0;
+  --ifm-color-primary-lightest: #77e2c1;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Inline code reads as a "chip" so commands pop in prose. */
+code {
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 5px;
+  padding: 0.1rem 0.35rem;
+}
+
+/* Keep code inside headings from looking boxed. */
+h1 code, h2 code, h3 code, h4 code {
+  font-size: 0.9em;
+}
+
+.markdown h2 {
+  margin-top: 2.2rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--ifm-toc-border-color);
+}
+
+/* Tables: let wide reference tables scroll instead of squishing. */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+}

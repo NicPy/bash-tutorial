@@ -1,0 +1,5 @@
+{
+  "label": "Data & Substitution",
+  "position": 5,
+  "link": { "type": "generated-index", "description": "Case statements, arrays, and every kind of substitution." }
+}
