@@ -11,11 +11,12 @@ const config = {
     v4: true,
   },
 
-  url: 'https://bash-cheat-code.local',
-  baseUrl: '/',
+  // Deployed as a GitHub Pages project site: https://NicPy.github.io/bash-tutorial/
+  url: 'https://NicPy.github.io',
+  baseUrl: '/bash-tutorial/',
 
-  organizationName: 'sam',
-  projectName: 'bash-cheat-code',
+  organizationName: 'NicPy',
+  projectName: 'bash-tutorial',
 
   onBrokenLinks: 'warn',
 
